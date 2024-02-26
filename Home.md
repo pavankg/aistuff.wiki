@@ -9,6 +9,7 @@ Welcome to the aistuff wiki!
 3. conda activate  (in the venv directory)
 4. create requirements.txt file under Langchain
 5. Add langchain and openai as libraries to be installed in requirements.txt
-6. pip install requirements
+6. pip install requirements.txt
+7. pip install ipykernel as separate command outside of requirements.txt as when project is deployed ipykernel is not required to be installed.
 
 
