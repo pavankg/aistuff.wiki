@@ -7,5 +7,8 @@ Welcome to the aistuff wiki!
 1. conda create -p venv python==3.9 -y
 2. conda init in venv directory
 3. conda activate  (in the venv directory)
+4. create requirements.txt file under Langchain
+5. Add langchain and openai as libraries to be installed in requirements.txt
+6. pip install requirements
 
 
